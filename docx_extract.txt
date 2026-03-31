@@ -1,0 +1,42 @@
+﻿1. Thành viên 1: Module Định danh & Hồ sơ người dùng (User & Auth)
+Người này sẽ lo việc "gác cổng" và quản lý thông tin khách hàng.
+Chức năng cốt lõi:
+Đăng ký, Đăng nhập (có thể tích hợp đăng nhập bằng Google/Facebook).
+Quên mật khẩu, đổi mật khẩu.
+Trang quản lý hồ sơ cá nhân của khách hàng (cập nhật tên, địa chỉ, số điện thoại).
+Phân quyền người dùng (Khách hàng bình thường vs. Quản trị viên).
+2. Thành viên 2: Module Trưng bày & Tìm kiếm Sản phẩm (Product Catalog)
+Người này chịu trách nhiệm biến website thành một siêu thị thực thụ, nơi khách hàng có thể đi dạo và ngắm đồ.
+Chức năng cốt lõi:
+Hiển thị trang chủ (banner, sản phẩm nổi bật, thú cưng mới về).
+Trang danh sách sản phẩm theo danh mục (Chó, Mèo, Thức ăn, Phụ kiện, Cát vệ sinh...).
+Thanh tìm kiếm (Search) và Bộ lọc (Filter theo giá, thương hiệu, giống loài).
+Trang Chi tiết sản phẩm (hiển thị hình ảnh, mô tả, thông số).
+3. Thành viên 3: Module Giỏ hàng & Thanh toán (Cart & Checkout)
+Đây là chức năng quan trọng nhất để tạo ra doanh thu, đòi hỏi sự chính xác cao về số liệu.
+Chức năng cốt lõi:
+Thêm/Sửa/Xóa sản phẩm trong Giỏ hàng.
+Tính toán tổng tiền (bao gồm cả thuế phí nếu có).
+Áp dụng mã giảm giá (Voucher/Coupon).
+Trang Checkout: Nhập thông tin giao hàng và tích hợp phương thức thanh toán (COD, chuyển khoản, hoặc cổng thanh toán như VNPay/Momo).
+4. Thành viên 4: Module Quản lý Đơn hàng & Vận chuyển (Order Management)
+Sau khi khách thanh toán, người này sẽ lo phần quy trình hậu cần.
+Chức năng cốt lõi:
+Tạo mã đơn hàng lưu vào cơ sở dữ liệu sau khi checkout thành công.
+Lịch sử mua hàng của khách hàng.
+Theo dõi trạng thái đơn hàng (Chờ xác nhận, Đang đóng gói, Đang giao, Thành công).
+Tính phí vận chuyển dựa trên địa chỉ (có thể tích hợp API của Giao Hàng Nhanh/GHTK).
+5. Thành viên 5: Module Quản trị viên & Kho hàng (Admin Dashboard)
+Người này sẽ xây dựng "phía sau cánh gà" (Admin Panel) để chủ cửa hàng vận hành siêu thị.
+Chức năng cốt lõi:
+Giao diện Dashboard tổng quan (Thống kê doanh thu, số đơn hàng).
+Quản lý Sản phẩm (Thêm, sửa, xóa thú cưng/đồ dùng, cập nhật số lượng tồn kho).
+Quản lý Danh mục (Thêm/sửa/xóa các loại danh mục).
+Quản lý Đơn hàng phía Admin (Duyệt đơn, cập nhật trạng thái giao hàng).
+6. Thành viên 6: Module Tương tác Khách hàng & Nội dung (Engagement & Content)
+Người này sẽ giúp website trở nên sống động, giữ chân khách hàng và tăng độ uy tín.
+Chức năng cốt lõi:
+Hệ thống Đánh giá & Bình luận (Review/Rating) dưới mỗi sản phẩm.
+Blog chia sẻ kiến thức (Cách chăm sóc chó con, chọn hạt cho mèo, v.v.).
+Danh sách Yêu thích (Wishlist) để khách lưu lại thú cưng muốn mua sau.
+Khung chat hỗ trợ trực tuyến (Live chat) hoặc form liên hệ.
